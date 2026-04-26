@@ -1,0 +1,95 @@
+body{
+     font-family: "Plus Jakarta Sans", sans-serif !important;
+     display: flex;
+     flex-direction: column;
+     min-height: 100vh;
+}
+
+/* for navbar */
+/* Custom navbar for SkyParkR */
+.my-navbar {
+  background-color: #d4d2d2 !important; /* Light gray */
+  border-bottom: 1px solid #ddd;        /* Subtle border */
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;        /* fixed weight */
+  transition: color 0.3s;  /* smooth hover color */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #191a1c;          /* blue hover (Bootstrap default) */
+  font-weight: 500;        /* prevent bold on hover */
+}
+
+.navbar-nav .nav-link.active {
+  color: #1a1a1b;
+  font-weight: 500;        /* keep it same */
+}
+
+.navbar-brand img {
+  height: 50px;   /* Adjust height */
+  max-height: 80px;  /* Prevent overflow */
+  width: auto;    /* Keep aspect ratio */
+}
+
+
+
+
+/* Footer */
+/* Footer Container */
+.containerOf-footer {
+    min-height: 6rem;
+    display: flex;
+    flex-direction: column;       /* stack items vertically */
+    justify-content: center;      /* center items vertically */
+    align-items: center;          /* center items horizontally */
+    background-color: #ebebeb;
+    padding: 1rem 0;
+}
+
+/* Social Icons */
+.footer-icon {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;         /* spacing between icons */
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-icon i {
+    color: #444;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.footer-icon i:hover {
+    color: #0d6efd;   /* hover effect */
+}
+
+/* Copyright */
+.copy-right {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+/* Footer Links */
+.f-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;        /* spacing between links */
+}
+
+.f-links a {
+    text-decoration: none;
+    color: #222;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.f-links a:hover {
+    color: #0d6efd;
+}
+
